@@ -294,6 +294,9 @@ html.cine.no-clouds.ready .world::after { opacity: 0; }
 .orbit-card .meta { margin-bottom: 0.25rem; }
 .orbit-card .stack { margin-top: 0.7rem; }
 .orbit-card .action { margin-top: 0.9rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.3rem; }
+.actions .action { margin-top: 0.9rem; }
+.actions .link { margin-top: 0.9rem; font-weight: 600; font-variant: small-caps; letter-spacing: 0.05em; font-size: 1.05rem; }
 .platforms { list-style: none; display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.75rem 0 0; padding: 0; }
 .platforms li { font-size: 0.9rem; font-weight: 600; font-variant: small-caps; letter-spacing: 0.04em; color: var(--aether); padding: 0.12rem 0.6rem; border: 1px solid rgba(134, 225, 236, 0.35); border-radius: 999px; }
 .platforms li[data-state] { color: var(--ivory-dim); border-style: dashed; border-color: rgba(239, 227, 198, 0.25); }
