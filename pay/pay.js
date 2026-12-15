@@ -10,7 +10,10 @@
   var UPI = { id: 'aspire.olympiad@ptyes', name: 'ASPIRE OLYMPIAD' };
   var id = new URLSearchParams(location.search).get('s') || '';
   var body = document.getElementById('body');
-  var phone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  // Phones and tablets: by name, or by touch screen (iPads and "Desktop site" mode hide the name).
+  var phone = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) ||
+    (navigator.maxTouchPoints || 0) > 1 ||
+    (window.matchMedia && matchMedia('(pointer: coarse)').matches);
   if (phone) document.documentElement.classList.add('is-phone');
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
