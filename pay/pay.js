@@ -83,10 +83,10 @@
       '<p>Scan with any UPI app. The amount is already filled in.</p>' +
       '<div class="qr" id="qr"></div>' +
       '<div class="upi">UPI ID: <b>' + esc(UPI.id) + '</b><br>Name: <b>' + esc(UPI.name) + '</b></div>' +
-      '<a class="btn main mobile-only" href="' + esc(upiLink(s)) + '">Pay with UPI app</a>' +
+      '<a class="btn main" href="' + esc(upiLink(s)) + '">Pay with UPI app</a>' +
       '<button type="button" class="btn plain" id="save">Save QR code</button>' +
       '<ol class="steps"><li>Pay ' + rupees(s.amount) + ' with Google Pay, PhonePe, Paytm or any UPI app.</li>' +
-      (phone ? '<li>Paying from this phone? Tap "Pay with UPI app", or save the QR code and pick it from your gallery in the UPI app.</li>' : '') +
+      '<li>Paying from this phone? Tap "Pay with UPI app", or save the QR code and pick it from your gallery in the UPI app.</li>' +
       '<li>When the payment is done, come back here and tap "I have paid".</li></ol>' +
       '<button type="button" class="btn navy" id="claim">I have paid</button>' +
       '</section>');
