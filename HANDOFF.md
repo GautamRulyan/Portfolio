@@ -13,6 +13,7 @@
 - `assets/scenes/`: painted layers `s{1-6}-{far,fg}[-mobile].{avif,webp}`.
 - Teaching figures: AMC 15, AIME 4, SASMO 11, INMO 1 (cleared in 2025, reached camp); the 4 who cleared RMO in 2026 will sit INMO.
 - Projects: Aspire Olympiad ecosystem (site, Google Play, Microsoft Store links), Aspire IELTS, Aspire Board, NIVA triage.
+- `pay/` (15 Dec 2026): fee slip and UPI payment page for Aspire Olympiad, opened from a link in the academy's WhatsApp message (`pay/?s=<slip id>`). Reads one slip from the academy's Firebase; the academy admin site makes the slips. QR codes by `vendor/qrcode.js` (qrcode-generator 1.4.4, MIT). Not linked from the main site.
 
 **Working notes:**
 - Edit `index.html` directly. The old generator (`scripts/build-html.mjs`), Playwright tests, design docs and full-size source art were never in this repo, and the local folder holding them was not found on 14 Dec 2026.
