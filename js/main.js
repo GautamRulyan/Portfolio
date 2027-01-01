@@ -10,6 +10,8 @@ root.classList.add('js');
 initDialog(document.getElementById('btn-write'), document.getElementById('dlg-message'));
 initSound(document.getElementById('btn-sound'));
 initCvLink(document.getElementById('link-cv'));
+const yr = document.getElementById('yr');
+if (yr) yr.textContent = new Date().getFullYear();
 
 const scenes = [...document.querySelectorAll('.scene')];
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
